@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   prerelease:
-    uses: newrelic/newrelic-agent-control/.github/workflows/shared_create_prerelease_pr.yml@dd182cdddfcbc609786b9b0b44d533096597e64d
+    uses: newrelic/newrelic-agent-control/.github/workflows/shared_create_prerelease_pr.yml@4533d0fe770750f8b3007a8fc0c5e1c9b0663ebb
     with:
       cargo_toml_path: "opamp-client/Cargo.toml"
     secrets:
