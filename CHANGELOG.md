@@ -8,6 +8,17 @@ New changes are added as change files in `.changelog/`, not here: the release mo
 
 ## Unreleased
 
+## v0.3.1 - 2026-12-10
+
+### ⛓️ Dependencies
+- Updated rust crate uuid to v1.29.3
+- Updated tokio-prost monorepo to v0.14.6
+- Updated rust crate rand to v0.10.4
+- Updated rust to v1.100.1
+- Updated rust crate url to v2.5.9
+- Updated rust crate rstest to v0.29.1
+- Updated rust crate http to v1.6.0
+
 ## v0.3.0 - 2026-10-22
 
 ### 🚀 Enhancements
