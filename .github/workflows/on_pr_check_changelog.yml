@@ -14,4 +14,4 @@ permissions:
 
 jobs:
   check-changelog:
-    uses: newrelic/newrelic-agent-control/.github/workflows/shared_check_changelog.yml@dd182cdddfcbc609786b9b0b44d533096597e64d # main
+    uses: newrelic/newrelic-agent-control/.github/workflows/shared_check_changelog.yml@7141fcb4f879f3a2e6913beb108778e4cfcda3ff # main

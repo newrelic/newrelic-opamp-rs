@@ -108,11 +108,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: newrelic/newrelic-agent-control/.github/actions/install-rust-toolchain@4533d0fe770750f8b3007a8fc0c5e1c9b0663ebb # main
+      - uses: newrelic/newrelic-agent-control/.github/actions/install-rust-toolchain@7141fcb4f879f3a2e6913beb108778e4cfcda3ff # main
         with:
           components: llvm-tools-preview
       - name: Install cargo-llvm-cov
-        uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+        uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2.91.0
         with:
           tool: cargo-llvm-cov
       - name: cargo generate-lockfile
